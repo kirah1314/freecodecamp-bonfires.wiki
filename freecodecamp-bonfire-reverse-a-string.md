@@ -28,7 +28,7 @@ It's a good idea to always start by reading the helpful links from FreeCodeCamp 
 
 ### My Approach
 Always keep in mind what is our bonfire objective: **reverse a string**. Let's go through the starting default codes:
-```
+```js
 function reverseString(str) {
   return str;
 }
@@ -60,26 +60,26 @@ FCC gave us a hint for this bonfire: _You may need to turn the string into an ar
 
 How do we turn a string into an array? We can use the `split()` method like this:
 
-```
+```js
 return str.split(); // console output ["hello"]
 ```
 
 Now that it's an array, we can reverse it by using the `reverse()` method like this:
 
-```
+```js
 return str.split().reverse(); // console output ["hello"]
 ```
 
 Click the Run tests button and we'll see "hello" appears on the console...why didn't "hello" get reversed? Let's take a look at how the `reverse()` method works with this example:
 
-```
+```js
 var myArray = ['one', 'two', 'three']; // this is an array with 3 elements
 myArray.reverse(); // console output ['three', 'two', 'one']
 ```
 
 Using the same example, this is how our codes will look like:
 
-```
+```js
 var myArray = ['hello']; // this is an array with 1 element
 myArray.reverse(); // console output ['hello']
 ```
@@ -89,13 +89,13 @@ Notice the difference? `Reverse()` method reverses an array based on the element
 
 Now our new code looks like this:
 
-```
+```js
 return str.split('').reverse(); // console output [ 'o', 'l', 'l', 'e', 'h' ]
 ```
 
 Our final step is to turn `str` back into a string as required by the bonfire. We can use the `join()` method like this: 
 
-```
+```js
 return str.split('').reverse().join(''); // console output olleh
 ```
 

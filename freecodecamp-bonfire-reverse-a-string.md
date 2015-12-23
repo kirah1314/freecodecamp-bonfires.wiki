@@ -3,11 +3,11 @@
 
 `Note all comments are my own opinions`
 
-### Bonfire Instructions  
+### Bonfire Instructions - Provided by FreeCodeCamp
 
 **Objective:** Reverse the provided string.
 
-You may need to turn the string into an array before you can reverse it. **Hint provided by FreeCodeCamp**
+You may need to turn the string into an array before you can reverse it.
 
 Your result must be a string.
 
@@ -20,7 +20,7 @@ Here are some helpful links:
 * [Array.join()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join)
 
 ### Additional Resources
-It's a good idea to always start by reading the helpful links from FreeCodeCamp (FCC). In general, the helpful links are the methods to use in solving the bonfire. Here are a few other helpful resources I've found during my time at FCC:
+It's a good idea to always start by reading the helpful links from FreeCodeCamp (FCC). In general, the helpful links are the methods to use in solving the bonfire. Here are a few other helpful resources I've used:
 * [w3schools](http://www.w3schools.com/jsref/jsref_reverse.asp) - I find their language easier to understand for beginners 
 * [devdocs](http://devdocs.io/javascript/global_objects/array/reverse) - similar to Mozilla but less clutter
 * [repl.it](https://repl.it/) - used as a JavaScript console so you can `console.log()` to your hearts desire
@@ -43,18 +43,18 @@ reverseString("hello");
 
 **If you're new to programming then you might be wondering what does this all mean? How does this all come together?**
 Let me break this down and explain:
-* Instead of `reverseString`, FCC could use `myFunction` so don't worry about the actual name itself. However FCC bonfires require the original function names to pass all the tests so do not change the default function names. Similarly for the `str` parameter, FCC could use `words` instead. The function and parameter names do not affect how we approach or solve the bonfire. 
-* Click the Run tests green button and we'll see the bonfire has 4 requirements. This is important to know because we're not just trying to reverse "hello", we have to reverse 3 strings. Bonfire test requirements:
+* Instead of `reverseString` and `str`, FCC could use `myFunction` and `words` so don't worry about the actual name itself. The function and parameter names do not affect how we approach or solve the bonfire. However FCC bonfires require the original function names to pass all the tests so do not change the default function names. 
+* Click the Run tests green button and we'll see the bonfire has 4 requirements. This is important to know because we're not just trying to reverse "hello", we will have to reverse 3 strings. Bonfire test requirements:
     1. return a string
     2. "hello" becomes "olleh"
     3. "Howdy" becomes "ydwoH"
     4. "Greetings from Earth" becomes "htraE morf sgniteerG" 
 * When we click the Run tests green button, "hello" appears on the black console below the Reset button. "hello" appears because the function was executed and the `return` statement returned the value of `str`
-* `str` is actually a variable for the string "hello", this is important because if we change "hello" to "reverse this string" (keep the quotes) and we click the Run tests green button, the black console will show "reverse this string". 
-* Remember our bonfire objective? That's right, we have to reverse a string. Now if `str` is a variable for the string "hello" or any other string, it becomes clear that we have to reverse `str`.
+* `str` is actually a variable for the string "hello", this is important because if we change "hello" to "reverse this string" (keep the quotes) or any string and we click the Run tests green button, the black console will show whatever is between those quotes `"    "`. 
+* Remember our bonfire objective? That's right, we have to reverse a string. Now let's think about it, if `str` is a variable for the string "hello", it becomes clear that we just have to reverse `str`. The string can be anything and we will reverse it by reversing `str`.
 
 ### Solution
-**SPOILER: Here I will go through the bonfire step-by-step on how to solve so if you prefer to solve it yourself then stop here.**
+**SPOILER: Here I will go through the bonfire step-by-step on how to solve so if you prefer to solve it by yourself then stop here.**
 
 FCC gave us a hint for this bonfire: _You may need to turn the string into an array before you can reverse it._
 
@@ -104,7 +104,9 @@ If we use `return str.split('').reverse().join();` instead then the output is a 
 ### Conclusion
 This bonfire is not a difficult bonfire but some campers over-complicate it by creating a new function, trying to reverse all 3 of the strings at the same time, writing their codes outside of the `reverseString` function, etc. In fact, the solution is provided by Mozilla on the `split()` method page. [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split)
 
-The methods we learn on this bonfire will be helpful in future bonfires so it really helps to understand them in detail. Here's a few more information about these methods:
-* The `split()` method is a method that _only_ works for strings 
-* The `reverse()` method is a method that _only_ works for arrays
-* The `join()` method is a method that _only_ works for arrays
+The methods we learn on this bonfire will be helpful in future bonfires so it really helps to understand them. Here's a few more information about these methods:
+* The `split()` method is a string method that _only_ works for strings 
+* The `reverse()` method is an array method that _only_ works for arrays
+* The `join()` method is an array method that _only_ works for arrays
+
+Comments? Suggestions? Questions? Message me on FCC @kirah1314 good luck and happy coding!

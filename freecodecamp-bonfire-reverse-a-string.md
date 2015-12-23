@@ -84,7 +84,7 @@ var myArray = ['hello']; // this is an array with 1 element
 myArray.reverse(); // console output ['hello']
 ```
 
-Notice the difference? `Reverse()` method reverses an array based on the elements so we have to split `str` into an array of characters before we could reverse it by adding `''` (also known as an empty string) to `split()` method's parameter. From Mozilla:
+Notice the difference? `reverse()` method reverses an array based on the elements so we have to split `str` into an array of characters before we could reverse it by adding `''` (also known as an empty string) to `split()` method's parameter. From Mozilla:
 >If separator is an empty string, str is converted to an array of characters.
 
 Now our new code looks like this:
